@@ -382,7 +382,7 @@ STM32F407VGT6 - 1 MB Flash
 ## Kurulum ve Kullanim
 
 1. **Bootloader'ı Yukle:** Custom bootloader projesini STM32CubeIDE ile build edin ve flashlayin.
-2. **GUI Uygulamasını Calistir:** `Uploader/dist/FirmwareUpdater.exe` dosyasini calistirin.
+2. **GUI Uygulamasını Calistir:** `Uploader` klasorunde `pip install -r requirements.txt` ve `python gui_uploader.py` komutlarini calistirin. Tek dosyalik `.exe` icin `build_exe.bat` dosyasini calistirin (cikti: `Uploader/dist/FirmwareUpdater.exe`).
 3. **Admin Girisi:** Ilk acilista admin sifrenizi belirleyin.
 4. **Ayarlar:** AES Anahtari, Drive ID ve Port ayarlarini girip "Sifreli Kaydet"e basin.
 5. **Guncelleme:** STM32'yi PA0 butonuyla boot moduna alip guncellemeyi baslatin.
